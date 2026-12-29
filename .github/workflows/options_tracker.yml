@@ -2,13 +2,7 @@ name: Nifty Intraday Options Tracker
 
 on:
   schedule:
-    # 09:15 AM IST -> 03:45 UTC
-    - cron: '45 3 * * 1-5'
-    # 09:30 AM IST to 03:15 PM IST -> 04:00 UTC to 09:45 UTC (Every 15 mins)
-    - cron: '*/15 4-9 * * 1-5'
-    # 03:30 PM IST -> 10:00 UTC
-    - cron: '0 10 * * 1-5'
-  
+    
   # Allows you to manually run the script anytime from the GitHub "Actions" tab
   workflow_dispatch:
 
